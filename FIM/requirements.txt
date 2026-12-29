@@ -1,0 +1,5 @@
+watchdog>=4
+pymongo>=4.6
+# for tests only
+pytest
+mongomock

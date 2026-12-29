@@ -1,0 +1,14 @@
+{
+  "protected_paths": [],
+  "local_mongo_uri": "mongodb://localhost:27017",
+  "database": "fim",
+  "scan_interval_seconds": 60,
+  "sync_interval_seconds": 15,
+  "exclude": [
+    "__pycache__",
+    ".git",
+    "*.swp",
+    "*~",
+    "~$*"
+  ]
+}
